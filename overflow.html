@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overflow</title>
+    <style>
+        .box {
+            width: 300px;
+            height: 300px;
+            border: 1px solid rgb(11, 8, 197);
+            font-size: larger;
+            /* overflow: hidden; */
+            overflow-y: scroll;
+            /* overflow-x: scroll; */
+            /* overflow: auto; */
+        }
+
+        .box-3 {
+            width: 300px;
+            height: 300px;
+            border: 1px solid rgb(11, 8, 197);
+            /* overflow: scroll; */
+            /* overflow-x: hidden; */
+            /* overflow-y: hidden; */
+            overflow: auto;
+            white-space: nowrap;
+
+
+        }
+
+        #elipsis {
+            width: 300px;
+            border: 2px solid red;
+            font-size: 20px;
+            white-space: nowrap;
+            overflow: hidden;
+            /* text-overflow: ellipsis; */
+            /* overflow-x: scroll; */
+            text-overflow: clip;
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <p title=" laboriosam sit quam nulla, hic aut sint repudiandae a. Harum magnam nesciunt, nisi magni dolore provident
+            aperiam optio cumque quo qui sapiente possimus quae commodi quasi in eveniet" id="elipsis">Lorem ipsum
+            dolor, sit amet consectetur adipisicing elit. Soluta deserunt, esse,
+            doloribus temporibus
+            laboriosam sit quam nulla, hic aut sint repudiandae a. Harum magnam nesciunt, nisi magni dolore provident
+            aperiam optio cumque quo qui sapiente possimus quae commodi quasi in eveniet mollitia voluptates a? Nobis
+            debitis quisquam deserunt neque eum!</p>
+    </header>
+    <div class="box">
+        <h2>Box No 1</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt, ipsa aperiam eum consequatur beatae animi,
+            itaque, laudantium doloremque aspernatur omnis aliquid quo pariatur? Nesciunt obcaecati facere, nemo
+            architecto voluptas ipsam labore reiciendis quod assumenda harum modi possimus explicabo minima alias
+            quisquam iste officiis fugit illo animi quas molestiae beatae sed doloribus? Libero magnam ullam neque earum
+            fugiat, corporis velit distinctio facere iure molestias qui? Aperiam ipsum corrupti officia suscipit
+            doloribus, pariatur aspernatur explicabo, itaque a adipisci aliquam qui sequi beatae accusantium commodi,
+            provident harum rerum consectetur facilis? Eum, aut, quibusdam voluptatem fugit sapiente perspiciatis esse,
+            dolor cum ex eligendi dignissimos! Aperiam eligendi doloremque culpa veniam labore et soluta ratione animi
+            modi deserunt sunt, nobis possimus molestiae illum tempora. Pariatur ratione qui repellat explicabo quod
+            culpa vitae maxime saepe doloribus dicta harum perspiciatis similique, ipsum in ex eaque velit debitis
+            labore, praesentium aut. Dicta eius repudiandae dolorum obcaecati eum, eaque doloribus.</p>
+    </div>
+    <div class="box">
+        <h2>Box No 2</h2>
+        <p>Molestias ex neque eaque facilis accusantium animi, saepe quo! Alias autem inventore, est reprehenderit
+            architecto amet commodi nostrum optio harum porro ut voluptates quaerat sequi sapiente dolorum distinctio.
+            Harum enim hic iste corrupti, repellendus rerum laudantium officia eligendi ut odio, placeat dolorem
+            temporibus reprehenderit cumque provident, asperiores saepe totam. Nostrum modi deleniti natus error impedit
+            tempore laboriosam asperiores sapiente recusandae, inventore id odit alias ex voluptates, explicabo veniam
+            nemo. Inventore molestias quam consequuntur quisquam provident. Mollitia, sunt consequatur! Sint nemo vel
+            corporis debitis ullam nesciunt aliquam neque. Maiores quis possimus repellat provident amet soluta itaque
+            sunt tenetur omnis laborum blanditiis deserunt dolor delectus, nobis voluptatibus incidunt eius pariatur
+            corrupti quisquam esse adipisci, quaerat doloremque? Laudantium error, voluptatum consequuntur aliquid
+            veniam iusto inventore! Velit vel facilis labore? Atque, veritatis adipisci iusto voluptatibus minima a
+            explicabo est eum asperiores perferendis deleniti ipsa accusamus aspernatur beatae, laboriosam nobis
+            repellat minus provident illo? Repellat.</p>
+    </div>
+    <div class="box">
+        <h2>Box No 3</h2>
+        <p>Vel, modi corrupti delectus laboriosam, consequatur ipsam pariatur voluptatibus culpa nostrum, aut
+            praesentium deleniti? Quam in esse debitis quis est nulla rerum, minima quos iure vel, obcaecati minus vero
+            earum expedita dolor. </p>
+    </div>
+    <div class="box-3">
+        <h2>box no 4</h2>
+        <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, cumque.architecto amet commodi nostrum
+            optio
+            harum porro ut voluptates quaerat sequi sapiente dolorum distinctio.
+            Harum enim hic iste corrupti, repellendus rerum laudantium officia eligendi ut odio, placeat dolorem
+            temporibus reprehenderit cumque provident, asperiores saepe totam. Nostrum modi deleniti natus error impedit
+            tempore laboriosam asperiores sapiente recusandae, inventore id odit alias ex architecto amet commodi
+            nostrum optio harum porro ut voluptates quaerat sequi sapiente dolorum distinctio.
+            Harum enim hic iste corrupti, repellendus rerum laudantium officia eligendi ut odio, placeat dolorem
+            temporibus reprehenderit cumque provident, asperiores saepe totam. Nostrum modi deleniti natus error impedit
+            tempore laboriosam asperiores sapiente recusandae, inventore id odit alias ex</p>
+    </div>
+</body>
+
+</html>

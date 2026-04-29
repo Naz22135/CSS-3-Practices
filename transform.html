@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform</title>
+    <style>
+        .container {
+            width: 200px;
+            height: 200px;
+            border: 1px solid rgb(27, 218, 9);
+            background-color: salmon;
+
+        }
+
+        .box {
+            width: 150px;
+            height: 150px;
+            border: 1px solid rgb(11, 8, 197);
+            background-color: cyan;
+            /* display: none; */
+            /* transform: scale(.7, .9); */
+            /* transform: scale3d(0.5, 0.8, 1); */
+            /* transform: scaleX(.7); */
+            /* transform: rotate(45deg); */
+            /* transform: rotate3d(1, 1, 0, 45deg); */
+            /* transform: translate(10px, 50px); */
+            /* transform: translate3d(10px, 30px, 0px); */
+            /* transform: skew(20deg, 40deg); */
+            transform: skewX(30deg);
+            /* transform: skewY(50deg); */
+
+        }
+
+        .box:hover {
+            transform: rotate(45deg);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">box 1</div>
+    </div>
+    <div class="container">
+        <div class="box">box 2</div>
+    </div>
+
+</body>
+
+</html>
